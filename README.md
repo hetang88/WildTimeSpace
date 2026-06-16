@@ -1,2 +1,14 @@
-# WildTimeSpace
-Foam Knowledge Base
+# 失控时空
+
+公众号内容记录与知识库
+
+## 目录结构
+
+- `articles/` — 已发布文章
+- `drafts/` — 草稿
+- `notes/` — 素材笔记
+- `ideas/` — 选题与灵感
+
+## 分支说明
+
+分支 `shikong-shikong` 专门用于维护「失控时空」公众号的内容资产。
